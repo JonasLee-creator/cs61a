@@ -1,0 +1,227 @@
+{
+  "main": {
+    "id": "a004b67c347ebfe1",
+    "type": "split",
+    "children": [
+      {
+        "id": "8225d0b58c9dc051",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "dbe23f9223bf53ba",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "17. Inheritance/4. Multiple Inheritance.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "4. Multiple Inheritance"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "2c82384871a33094",
+    "type": "split",
+    "children": [
+      {
+        "id": "87ea0730d53270f0",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "7997a0cfa81f387d",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "e5d552f5a446c062",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "9fa31d755ec804d8",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200
+  },
+  "right": {
+    "id": "0cf35c4d1aae41f7",
+    "type": "split",
+    "children": [
+      {
+        "id": "1393bcdbaefdb5d2",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "5aee89236620d9fc",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "25. Calculator/1. Exceptions.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "1. Exceptions 的反向链接列表"
+            }
+          },
+          {
+            "id": "4ae2a3279d3ddc9b",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "1. Functions/3. Defining Functions.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "3. Defining Functions 的出链列表"
+            }
+          },
+          {
+            "id": "e9a4e9a3b9d6c621",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "5e3a2b8074d5a875",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "b38788c3e54ca514",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "1. Functions/3. Defining Functions.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "3. Defining Functions 的大纲"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:新建数据库": false,
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "mermaid-tools:Open Mermaid Toolbar": false
+    }
+  },
+  "active": "dbe23f9223bf53ba",
+  "lastOpenFiles": [
+    "17. Inheritance/3. Attribute Lookup Practice.md",
+    "17. Inheritance/2. Object-Oriented Design.md",
+    "17. Inheritance/1. Inheritance.md",
+    "16. Attributes/5. Attribute Assignment.md",
+    "16. Attributes/4. Bound Methods.md",
+    "16. Attributes/3. Class Attributes.md",
+    "16. Attributes/2. Attribute Lookup.md",
+    "16. Attributes/1. Method Calls.md",
+    "15. Objects/4. Methods.md",
+    "15. Objects/3. Creating Instances.md",
+    "15. Objects/2. Class Statements.md",
+    "15. Objects/1. Object-Oriented Programming.md",
+    "14. Generators/3. Example.md",
+    "14. Generators/2. Generators & Iterators.md",
+    "14. Generators/1. Generators.md",
+    "13. Iterators/6. Using Iterators.md",
+    "13. Iterators/5. Zip.md",
+    "13. Iterators/4. Built-in Iterator Functions.md",
+    "13. Iterators/3. For Statements.md",
+    "13. Iterators/2. Dictionary Iteration.md",
+    "13. Iterators/1. Iterators.md",
+    "11. Trees/3. Examples.md",
+    "12. Mutability/5. Mutable Functions.md",
+    "12. Mutability/4. Mutation.md",
+    "12. Mutability/3. Tuples.md",
+    "12. Mutability/2. Mutation Operations.md",
+    "32. DataBases",
+    "31. Aggregation",
+    "30. Tables",
+    "30 Arithmetic",
+    "29. SQL",
+    "28. Macros",
+    "27. Programs as Data",
+    "26. Interpreters",
+    "25. Calculator",
+    "24. Scheme Lists",
+    "1. Functions/environment diagrams.png"
+  ]
+}
